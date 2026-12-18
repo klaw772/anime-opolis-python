@@ -10,7 +10,7 @@ Node/npm
 ## API Installation and Usage
 
 Clone the repository.
-Navigate into the folder, activate the virtual environment, and run `python3 -m pip install -r requirements.txt` to install all dependencies. Then run `flask --app index run`. This will start the API server.
+Navigate into the folder, [activate the virtual environment](https://flask.palletsprojects.com/en/stable/installation/), and run `python3 -m pip install -r requirements.txt` to install all dependencies. Then run `flask --app index run`. This will start the API server.
 To test API endpoints, use a client such as Postman or Thunder Client. The URL for this server is http://127.0.0.1:5000.
 
 ## Client Installation
