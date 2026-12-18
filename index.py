@@ -61,4 +61,9 @@ def hello_world():
 
 @app.route("/animes")
 def animes():
-    return jsonify(animeData)
+    return jsonify({"todo": "return all animes"})
+
+@app.route("/animes/<id>")
+def anime_by_id(id):
+    print(id)
+    return jsonify({"todo": "find a specific anime  "})
